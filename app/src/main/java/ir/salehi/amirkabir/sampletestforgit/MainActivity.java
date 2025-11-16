@@ -6,8 +6,8 @@ import android.os.Bundle;
 
 public class MainActivity extends AppCompatActivity {
 
-    String activityName = "mainacitivity";
-    String activitysecond = "secondactivity";
+    String activityName = "main activity";
+    String activitysecond = "second activity";
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
